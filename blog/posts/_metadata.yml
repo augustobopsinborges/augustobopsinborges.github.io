@@ -5,3 +5,18 @@ toc-location: right
 number-sections: false
 author: "Augusto Bopsin Borges"
 license: "CC BY 4.0"
+
+# Comments: giscus stores them as GitHub Discussions of this repository
+# (Announcements category). Quarto looks up repo-id and category-id at render time.
+comments:
+  giscus:
+    repo: augustobopsinborges/augustobopsinborges.github.io
+    category: Announcements
+    mapping: pathname
+    reactions-enabled: true
+    loading: lazy
+    input-position: top
+    language: en
+    theme:
+      light: light
+      dark: dark_dimmed
