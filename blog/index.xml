@@ -12,28 +12,6 @@
 <generator>quarto-1.11.9</generator>
 <lastBuildDate>Sun, 08 Nov 2026 00:00:00 GMT</lastBuildDate>
 <item>
-  <title>Why this site</title>
-  <dc:creator>Augusto Bopsin Borges</dc:creator>
-  <link>https://augustobopsinborges.github.io/blog/posts/2026-11-08-hello/</link>
-  <description><![CDATA[ 
-
-
-
-
-
-<p>This site has two halves.</p>
-<p>The first is the set of pages you reach from the top bar — <a href="../../../research.html">research</a>, <a href="../../../publications.html">publications</a>, <a href="../../../software.html">software</a>. They describe what I work on and change slowly, when a paper is accepted or a program gains a feature.</p>
-<p>The second is this blog. It is for the things that do not fit in a paper but are worth writing down once, carefully: a derivation that every textbook skips a step of, a numerical detail that cost an afternoon, a comparison between two ways of doing the same computation. The model is of short posts, self-contained, with the equations and the code in plain sight.</p>
-<p>Posts are written in <a href="https://quarto.org">Quarto</a>, so mathematics renders with KaTeX and code blocks can be executed when the page is built. Everything is in the <a href="https://github.com/augustobopsinborges/augustobopsinborges.github.io">repository</a>; corrections are welcome as issues or pull requests.</p>
-
-
-
-<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-reuse"><h2 class="anchored quarto-appendix-heading">Reuse</h2><div class="quarto-appendix-contents"><div><a rel="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></div></div></section></div> ]]></description>
-  <category>meta</category>
-  <guid>https://augustobopsinborges.github.io/blog/posts/2026-11-08-hello/</guid>
-  <pubDate>Sun, 08 Nov 2026 00:00:00 GMT</pubDate>
-</item>
-<item>
   <title>The Biot coefficient in one thought experiment</title>
   <dc:creator>Augusto Bopsin Borges</dc:creator>
   <link>https://augustobopsinborges.github.io/blog/posts/2026-11-08-biot-coefficient/</link>
@@ -78,6 +56,28 @@
   <category>poromechanics</category>
   <category>derivations</category>
   <guid>https://augustobopsinborges.github.io/blog/posts/2026-11-08-biot-coefficient/</guid>
+  <pubDate>Sun, 08 Nov 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Why this site</title>
+  <dc:creator>Augusto Bopsin Borges</dc:creator>
+  <link>https://augustobopsinborges.github.io/blog/posts/2026-11-08-hello/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p>This site has two halves.</p>
+<p>The first is the set of pages you reach from the top bar — <a href="../../../research.html">research</a>, <a href="../../../publications.html">publications</a>, <a href="../../../software.html">software</a>. They describe what I work on and change slowly, when a paper is accepted or a program gains a feature.</p>
+<p>The second is this blog. It is for the things that do not fit in a paper but are worth writing down once, carefully: a derivation that every textbook skips a step of, a numerical detail that cost an afternoon, a comparison between two ways of doing the same computation. The model is of short posts, self-contained, with the equations and the code in plain sight.</p>
+<p>Posts are written in <a href="https://quarto.org">Quarto</a>, so mathematics renders with KaTeX and code blocks can be executed when the page is built. Everything is in the <a href="https://github.com/augustobopsinborges/augustobopsinborges.github.io">repository</a>; corrections are welcome as issues or pull requests.</p>
+
+
+
+<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-reuse"><h2 class="anchored quarto-appendix-heading">Reuse</h2><div class="quarto-appendix-contents"><div><a rel="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></div></div></section></div> ]]></description>
+  <category>meta</category>
+  <guid>https://augustobopsinborges.github.io/blog/posts/2026-11-08-hello/</guid>
   <pubDate>Sun, 08 Nov 2026 00:00:00 GMT</pubDate>
 </item>
 </channel>
