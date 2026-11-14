@@ -12,7 +12,7 @@ Personal and professional website of Augusto Bopsin Borges, built with
 | `research.qmd`, `publications.qmd`, `software.qmd`, `about.qmd` | the research pages |
 | `blog/index.qmd` | blog listing (also publishes the RSS feed `blog/index.xml`) |
 | `blog/posts/<date>-<slug>/index.qmd` | one folder per post |
-| `_theme/` | design tokens and styles (`base.scss` shared, `light.scss`, `dark.scss`), fonts (`head.html`) |
+| `_theme/` | design tokens and styles (`base.scss` shared, `light.scss`, `dark.scss`), fonts (`head.html`), view counter (`goatcounter.html`) |
 | `files/` | downloadable files (BibTeX, PDFs) |
 | `images/` | favicon and portrait |
 | `.github/workflows/publish.yml` | renders on every push to `main` and publishes to the `gh-pages` branch |

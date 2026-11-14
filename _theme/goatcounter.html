@@ -1,0 +1,32 @@
+<!-- GoatCounter: cookie-free page view counting (https://www.goatcounter.com).
+     count.js does not count visits from localhost, so previews stay out of the stats.
+     "/x/index.html" and "/x/" are counted as the same page. -->
+<script>
+  window.goatcounter = {
+    path: function (p) { return p.replace(/index\.html$/, ''); }
+  };
+</script>
+<script data-goatcounter="https://augustobopsinborges.goatcounter.com/count"
+        async src="https://gc.zgo.at/count.js"></script>
+<script>
+  // Show the view count of a blog post next to its author and date.
+  document.addEventListener('DOMContentLoaded', function () {
+    var path = location.pathname.replace(/index\.html$/, '');
+    var meta = document.querySelector('.quarto-title-meta');
+    if (!meta || path.indexOf('/blog/posts/') !== 0) return;
+    fetch('https://augustobopsinborges.goatcounter.com/counter/' +
+          encodeURIComponent(path) + '.json')
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (data) {
+        if (!data || !data.count) return;
+        var block = document.createElement('div');
+        block.className = 'post-views';
+        block.innerHTML =
+          '<div class="quarto-title-meta-heading">Views</div>' +
+          '<div class="quarto-title-meta-contents"><p></p></div>';
+        block.querySelector('p').textContent = data.count;
+        meta.appendChild(block);
+      })
+      .catch(function () {});
+  });
+</script>

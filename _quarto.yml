@@ -51,7 +51,7 @@ format:
     theme:
       light: [cosmo, _theme/base.scss, _theme/light.scss]
       dark: [cosmo, _theme/base.scss, _theme/dark.scss]
-    include-in-header: _theme/head.html
+    include-in-header: [_theme/head.html, _theme/goatcounter.html]
     toc: false
     title-block-banner: false
     page-layout: article
