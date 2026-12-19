@@ -1,5 +1,47 @@
 [
   {
+    "objectID": "publications.html",
+    "href": "publications.html",
+    "title": "Publications",
+    "section": "",
+    "text": "A BibTeX file with every entry on this page: publications.bib. The same list is kept on Lattes and ORCID."
+  },
+  {
+    "objectID": "publications.html#journal-articles",
+    "href": "publications.html#journal-articles",
+    "title": "Publications",
+    "section": "Journal articles",
+    "text": "Journal articles\n\n\nA micromechanics-based approach to the poroelastic behavior of a double-porosity jointed rock medium Borges, A. B., Maghous, S. Submitted to Computers and Geotechnics, 2026. Under review\nA simplified numerical approach to the evaluation of residual shaft friction induced by concrete curing in drilled shafts on granular soils Borges, A. B., Linn, R. V., Schnaid, F., Maghous, S. Revista IBRACON de Estruturas e Materiais, 13(5), e13505, 2020. DOI\n\n\nCompanion papers extending the double-porosity formulation to time-dependent, thermal and chemical couplings, to partially saturated media and to elastoplastic constituents are in preparation."
+  },
+  {
+    "objectID": "publications.html#conference-papers",
+    "href": "publications.html#conference-papers",
+    "title": "Publications",
+    "section": "Conference papers",
+    "text": "Conference papers\n\n\nMicromechanical approach to the effective poroelastic behavior of jointed rock masses under one-dimensional consolidation and finite element implementation Borges, A. B., Maghous, S. XLIII Ibero-Latin American Congress on Computational Methods in Engineering (CILAMCE 2022), Foz do Iguaçu, 2022.\nMicromechanics approach to the effective permeability of a jointed rock Borges, A. B., Maghous, S. XLI Ibero-Latin American Congress on Computational Methods in Engineering (CILAMCE 2020), Foz do Iguaçu, 2020.\nA simplified numerical approach to evaluation of residual shaft friction in drilled shafts Borges, A. B., Linn, R. V., Schnaid, F., Maghous, S. XL Ibero-Latin American Congress on Computational Methods in Engineering (CILAMCE 2019), Natal, 2019.\nAvaliação dos materiais de jazida para revestimento primário do município de Maquiné-RS e propostas de otimização Borges, A. B., Núñez, W. P., Bressani, L. A., Nervis, L. O. XIX Congresso Brasileiro de Mecânica dos Solos e Engenharia Geotécnica (COBRAMSEG 2018), Salvador, 2018.\nEstudo do comportamento mecânico de um solo argila arenosa estabilizado com casca de ovo galináceo calcinada Santos, J. S., Pantoja, B. F., Queiroz, L. C., Borges, A. B. XIX Congresso Brasileiro de Mecânica dos Solos e Engenharia Geotécnica (COBRAMSEG 2018), Salvador, 2018."
+  },
+  {
+    "objectID": "publications.html#books",
+    "href": "publications.html#books",
+    "title": "Publications",
+    "section": "Books",
+    "text": "Books\n\n\nPontes Dresch, F., Goto, H., Schmitz, R. J., Borges, A. B. 1st ed. Porto Alegre: Sagah, 2018. 198 p.\nO livro do Aprovado: um conteúdo por dia para passar no ENEM Borges, A. B., Tonolli, C., Alba, D., Machado, E., Bernardi, F., Meister, J., Pereira, L., Pereira, M., Bartelli, M., Paesi, R., Morais, T., Dolgener, V., Schneider, V., Rocha, V. 1st ed. Porto Alegre: Penso, 2018. 144 p."
+  },
+  {
+    "objectID": "publications.html#patent",
+    "href": "publications.html#patent",
+    "title": "Publications",
+    "section": "Patent",
+    "text": "Patent\n\n\nSistema multiplicador da área de coleta de radiação solar e processos de tratamento de fluidos Chauque, B. J. M., Borges, A. B., Rott, M. B., Benetti, A. D. Patent application BR 10 2022 026159 8, INPI (Brazil), filed 21 December 2022."
+  },
+  {
+    "objectID": "publications.html#theses",
+    "href": "publications.html#theses",
+    "title": "Publications",
+    "section": "Theses",
+    "text": "Theses\n\n\nFormulação micromecânica do comportamento poroelástico de meios rochosos fraturados e implementação computacional Borges, A. B. Doctoral thesis, Graduate Program in Civil Engineering (PPGEC), Federal University of Rio Grande do Sul, Porto Alegre. Advisor: Prof. Samir Maghous. English title: Micromechanical formulation of the poroelastic behavior of jointed rock media and computational implementation. In preparation\nAnálise dos efeitos das tensões residuais em estacas escavadas: abordagem computacional Borges, A. B. Master’s thesis, PPGEC / UFRGS, Porto Alegre, 2019. Advisors: Prof. Samir Maghous and Prof. Renato Vaz Linn. English title: Analysis of the effects of residual stresses on bored piles: a computational approach.\nAnálise do método de manutenção e dos materiais de jazida de estradas vicinais com revestimento primário no município de Maquiné e a aplicabilidade de práticas para otimização Borges, A. B. Undergraduate thesis, Civil Engineering, UFRGS, Porto Alegre, 2016. Advisor: Prof. Washington Peres Núñez."
+  },
+  {
     "objectID": "research.html",
     "href": "research.html",
     "title": "Research",
@@ -42,55 +84,6 @@
     "text": "Earlier work\nBefore turning to fractured rock, my research dealt with deep foundations. My master’s thesis, co-advised by Prof. Samir Maghous and Prof. Renato Vaz Linn, proposed a simplified numerical approach to the residual shaft friction that develops in drilled shafts as the concrete cures in granular soils, published in the Revista IBRACON de Estruturas e Materiais in 2020. Earlier still, my undergraduate thesis assessed the local materials and maintenance practices of unpaved roads in Maquiné, in the coastal range of Rio Grande do Sul."
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Augusto Bopsin Borges",
-    "section": "",
-    "text": "Augusto Bopsin Borges Geotechnical engineer · M.Sc. · PhD candidate, PPGEC / UFRGS\nI am a geotechnical engineer working at the meeting point of practice and research. In practice, I lead the geotechnical design of critical mining structures — tailings dams, waste piles, stockpiles and dry stacking facilities — as a senior engineer at DF+ Engenharia, in Belo Horizonte. In research, I build micromechanical models for the poroelastic behavior of jointed rock masses and implement them in finite element codes, as a doctoral candidate at the Graduate Program in Civil Engineering (PPGEC) of the Federal University of Rio Grande do Sul (UFRGS), under the supervision of Prof. Samir Maghous.\n\nResearch Publications Software Blog\n\n\nORCID Lattes LinkedIn GitHub Email"
-  },
-  {
-    "objectID": "index.html#research-interests",
-    "href": "index.html#research-interests",
-    "title": "Augusto Bopsin Borges",
-    "section": "Research interests",
-    "text": "Research interests\n\n\nMicromechanics of jointed rock\nHomogenization of rock masses crossed by families of joints: long joints as interfaces, short joints through Eshelby-based schemes, and the resulting double-porosity poroelastic coefficients.\n\n\nCoupled poromechanics\nExtensions of the double-porosity formulation to time-dependent, thermal and chemical couplings, to partially saturated media and to elastoplastic constituents.\n\n\nFinite element computation\nThree-dimensional finite element codes for Biot poroelasticity with one or two porous systems, from the variational formulation to the solver and the pre- and post-processing chain.\n\n\nField-scale applications\nDeep tunnels and reservoirs in fractured rock masses, where drainage, settlement and pressure changes are governed by the interplay between joints and matrix.\n\n\n\nMore on the research →"
-  },
-  {
-    "objectID": "index.html#engineering-practice",
-    "href": "index.html#engineering-practice",
-    "title": "Augusto Bopsin Borges",
-    "section": "Engineering practice",
-    "text": "Engineering practice\n\n\nTailings storage facilities\nDesign, raising and safety of tailings dams, from conceptual to executive phases; monitoring, instrumentation and performance reporting as part of Engineer of Record teams.\n\n\nWaste piles and dry stacking\nSoil and rock waste facilities, stockpiles and filtered tailings stacks for gold and iron mining, for throughputs up to 11 Mt/y and stack heights above 300 m.\n\n\nFoundations and slopes\nFoundation systems for large industrial plants, including vibrating structures; stability of natural and engineered slopes; seepage and geotechnical risk assessment.\n\n\nComputational geotechnics\nFinite element and limit equilibrium modeling, constitutive modeling and multivariate analysis of geotechnical data, in Python and Fortran.\n\n\n\nBackground and experience →"
-  },
-  {
-    "objectID": "index.html#from-the-blog",
-    "href": "index.html#from-the-blog",
-    "title": "Augusto Bopsin Borges",
-    "section": "From the blog",
-    "text": "From the blog\nNotes on poromechanics, numerical methods and the tools around them. Every post is listed on the blog page, which also carries an RSS feed.\n\n\n\n\n\nThe Biot coefficient in one thought experiment\n\n\n\nporomechanics\n\nderivations\n\n\n\n\nWhy b = 1 − K/Kₛ: the unjacketed test, the two state equations of linear poroelasticity, and what the result says about rocks versus soils.\n\n\n\n\n\n\nNov 8, 2026\n\n3 min\n\n\n\n\n\n\nWhy this site\n\n\n\nmeta\n\n\n\n\nWhat to expect here: research pages that change slowly, and a blog of short notes that change often.\n\n\n\n\n\n\nNov 8, 2026\n\n1 min\n\n\n\n\nNo matching items\n\n\nAll posts →"
-  },
-  {
-    "objectID": "index.html#recent-publications",
-    "href": "index.html#recent-publications",
-    "title": "Augusto Bopsin Borges",
-    "section": "Recent publications",
-    "text": "Recent publications\n\n\nA micromechanics-based approach to the poroelastic behavior of a double-porosity jointed rock medium Borges, A. B., Maghous, S. Submitted to Computers and Geotechnics, 2026. Under review\nMicromechanical approach to the effective poroelastic behavior of jointed rock masses under one-dimensional consolidation and finite element implementation Borges, A. B., Maghous, S. XLIII Ibero-Latin American Congress on Computational Methods in Engineering (CILAMCE 2022), Foz do Iguaçu, 2022.\nA simplified numerical approach to the evaluation of residual shaft friction induced by concrete curing in drilled shafts on granular soils Borges, A. B., Linn, R. V., Schnaid, F., Maghous, S. Revista IBRACON de Estruturas e Materiais, 13(5), e13505, 2020.\n\n\n\nAll publications →"
-  },
-  {
-    "objectID": "index.html#software",
-    "href": "index.html#software",
-    "title": "Augusto Bopsin Borges",
-    "section": "Software",
-    "text": "Software\nI develop finite element programs for poroelastic analysis — GEOMECH3D for single-porosity Biot media and GEOMECH3D-DP for the double-porosity formulation — together with their GiD® pre- and post-processing problem types, and GeoMicroLab, a Python library for implementing and verifying micromechanical models of porous and fractured materials.\n\nBrowse the software →"
-  },
-  {
-    "objectID": "blog/posts/2026-11-08-hello/index.html",
-    "href": "blog/posts/2026-11-08-hello/index.html",
-    "title": "Why this site",
-    "section": "",
-    "text": "This site has two halves.\nThe first is the set of pages you reach from the top bar — research, publications, software. They describe what I work on and change slowly, when a paper is accepted or a program gains a feature.\nThe second is this blog. It is for the things that do not fit in a paper but are worth writing down once, carefully: a derivation that every textbook skips a step of, a numerical detail that cost an afternoon, a comparison between two ways of doing the same computation. The model is of short posts, self-contained, with the equations and the code in plain sight.\nPosts are written in Quarto, so mathematics renders with KaTeX and code blocks can be executed when the page is built. Everything is in the repository; corrections are welcome as issues or pull requests.\n\n\n\nReuseCC BY 4.0"
-  },
-  {
     "objectID": "software.html",
     "href": "software.html",
     "title": "Software",
@@ -119,46 +112,11 @@
     "text": "GeoMicroLab\nPython library to implement, audit, verify and compare micromechanical models of porous materials and fractured rock. Every formulation states its hypotheses, documents its equations and declares its limitations, and the documentation distinguishes, line by line, what is implemented, tested, verified mathematically and validated against experiments."
   },
   {
-    "objectID": "publications.html",
-    "href": "publications.html",
-    "title": "Publications",
+    "objectID": "blog/posts/2026-11-08-hello/index.html",
+    "href": "blog/posts/2026-11-08-hello/index.html",
+    "title": "Why this site",
     "section": "",
-    "text": "A BibTeX file with every entry on this page: publications.bib. The same list is kept on Lattes and ORCID."
-  },
-  {
-    "objectID": "publications.html#journal-articles",
-    "href": "publications.html#journal-articles",
-    "title": "Publications",
-    "section": "Journal articles",
-    "text": "Journal articles\n\n\nA micromechanics-based approach to the poroelastic behavior of a double-porosity jointed rock medium Borges, A. B., Maghous, S. Submitted to Computers and Geotechnics, 2026. Under review\nA simplified numerical approach to the evaluation of residual shaft friction induced by concrete curing in drilled shafts on granular soils Borges, A. B., Linn, R. V., Schnaid, F., Maghous, S. Revista IBRACON de Estruturas e Materiais, 13(5), e13505, 2020. DOI\n\n\nCompanion papers extending the double-porosity formulation to time-dependent, thermal and chemical couplings, to partially saturated media and to elastoplastic constituents are in preparation."
-  },
-  {
-    "objectID": "publications.html#conference-papers",
-    "href": "publications.html#conference-papers",
-    "title": "Publications",
-    "section": "Conference papers",
-    "text": "Conference papers\n\n\nMicromechanical approach to the effective poroelastic behavior of jointed rock masses under one-dimensional consolidation and finite element implementation Borges, A. B., Maghous, S. XLIII Ibero-Latin American Congress on Computational Methods in Engineering (CILAMCE 2022), Foz do Iguaçu, 2022.\nMicromechanics approach to the effective permeability of a jointed rock Borges, A. B., Maghous, S. XLI Ibero-Latin American Congress on Computational Methods in Engineering (CILAMCE 2020), Foz do Iguaçu, 2020.\nA simplified numerical approach to evaluation of residual shaft friction in drilled shafts Borges, A. B., Linn, R. V., Schnaid, F., Maghous, S. XL Ibero-Latin American Congress on Computational Methods in Engineering (CILAMCE 2019), Natal, 2019.\nAvaliação dos materiais de jazida para revestimento primário do município de Maquiné-RS e propostas de otimização Borges, A. B., Núñez, W. P., Bressani, L. A., Nervis, L. O. XIX Congresso Brasileiro de Mecânica dos Solos e Engenharia Geotécnica (COBRAMSEG 2018), Salvador, 2018.\nEstudo do comportamento mecânico de um solo argila arenosa estabilizado com casca de ovo galináceo calcinada Santos, J. S., Pantoja, B. F., Queiroz, L. C., Borges, A. B. XIX Congresso Brasileiro de Mecânica dos Solos e Engenharia Geotécnica (COBRAMSEG 2018), Salvador, 2018."
-  },
-  {
-    "objectID": "publications.html#books",
-    "href": "publications.html#books",
-    "title": "Publications",
-    "section": "Books",
-    "text": "Books\n\n\nPontes Dresch, F., Goto, H., Schmitz, R. J., Borges, A. B. 1st ed. Porto Alegre: Sagah, 2018. 198 p.\nO livro do Aprovado: um conteúdo por dia para passar no ENEM Borges, A. B., Tonolli, C., Alba, D., Machado, E., Bernardi, F., Meister, J., Pereira, L., Pereira, M., Bartelli, M., Paesi, R., Morais, T., Dolgener, V., Schneider, V., Rocha, V. 1st ed. Porto Alegre: Penso, 2018. 144 p."
-  },
-  {
-    "objectID": "publications.html#patent",
-    "href": "publications.html#patent",
-    "title": "Publications",
-    "section": "Patent",
-    "text": "Patent\n\n\nSistema multiplicador da área de coleta de radiação solar e processos de tratamento de fluidos Chauque, B. J. M., Borges, A. B., Rott, M. B., Benetti, A. D. Patent application BR 10 2022 026159 8, INPI (Brazil), filed 21 December 2022."
-  },
-  {
-    "objectID": "publications.html#theses",
-    "href": "publications.html#theses",
-    "title": "Publications",
-    "section": "Theses",
-    "text": "Theses\n\n\nFormulação micromecânica do comportamento poroelástico de meios rochosos fraturados e implementação computacional Borges, A. B. Doctoral thesis, Graduate Program in Civil Engineering (PPGEC), Federal University of Rio Grande do Sul, Porto Alegre. Advisor: Prof. Samir Maghous. English title: Micromechanical formulation of the poroelastic behavior of jointed rock media and computational implementation. In preparation\nAnálise dos efeitos das tensões residuais em estacas escavadas: abordagem computacional Borges, A. B. Master’s thesis, PPGEC / UFRGS, Porto Alegre, 2019. Advisors: Prof. Samir Maghous and Prof. Renato Vaz Linn. English title: Analysis of the effects of residual stresses on bored piles: a computational approach.\nAnálise do método de manutenção e dos materiais de jazida de estradas vicinais com revestimento primário no município de Maquiné e a aplicabilidade de práticas para otimização Borges, A. B. Undergraduate thesis, Civil Engineering, UFRGS, Porto Alegre, 2016. Advisor: Prof. Washington Peres Núñez."
+    "text": "This site has two halves.\nThe first is the set of pages you reach from the top bar — research, publications, software. They describe what I work on and change slowly, when a paper is accepted or a program gains a feature.\nThe second is this blog. It is for the things that do not fit in a paper but are worth writing down once, carefully: a derivation that every textbook skips a step of, a numerical detail that cost an afternoon, a comparison between two ways of doing the same computation. The model is of short posts, self-contained, with the equations and the code in plain sight.\nPosts are written in Quarto, so mathematics renders with KaTeX and code blocks can be executed when the page is built. Everything is in the repository; corrections are welcome as issues or pull requests.\n\n\n\nReuseCC BY 4.0"
   },
   {
     "objectID": "blog/posts/2026-11-08-biot-coefficient/index.html",
@@ -257,5 +215,47 @@
     "title": "About",
     "section": "About this site",
     "text": "About this site\nBuilt with Quarto and hosted on GitHub Pages. The source is on GitHub."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Augusto Bopsin Borges",
+    "section": "",
+    "text": "Augusto Bopsin Borges Geotechnical engineer · M.Sc. · PhD candidate, PPGEC / UFRGS\nI am a geotechnical engineer working at the meeting point of practice and research. In practice, I lead the geotechnical design of critical mining structures — tailings dams, waste piles, stockpiles and dry stacking facilities — as a senior engineer at DF+ Engenharia, in Belo Horizonte. In research, I build micromechanical models for the poroelastic behavior of jointed rock masses and implement them in finite element codes, as a doctoral candidate at the Graduate Program in Civil Engineering (PPGEC) of the Federal University of Rio Grande do Sul (UFRGS), under the supervision of Prof. Samir Maghous.\n\nResearch Publications Software Blog\n\n\nORCID Lattes LinkedIn GitHub Email"
+  },
+  {
+    "objectID": "index.html#research-interests",
+    "href": "index.html#research-interests",
+    "title": "Augusto Bopsin Borges",
+    "section": "Research interests",
+    "text": "Research interests\n\n\nMicromechanics of jointed rock\nHomogenization of rock masses crossed by families of joints: long joints as interfaces, short joints through Eshelby-based schemes, and the resulting double-porosity poroelastic coefficients.\n\n\nCoupled poromechanics\nExtensions of the double-porosity formulation to time-dependent, thermal and chemical couplings, to partially saturated media and to elastoplastic constituents.\n\n\nFinite element computation\nThree-dimensional finite element codes for Biot poroelasticity with one or two porous systems, from the variational formulation to the solver and the pre- and post-processing chain.\n\n\nField-scale applications\nDeep tunnels and reservoirs in fractured rock masses, where drainage, settlement and pressure changes are governed by the interplay between joints and matrix.\n\n\n\nMore on the research →"
+  },
+  {
+    "objectID": "index.html#engineering-practice",
+    "href": "index.html#engineering-practice",
+    "title": "Augusto Bopsin Borges",
+    "section": "Engineering practice",
+    "text": "Engineering practice\n\n\nTailings storage facilities\nDesign, raising and safety of tailings dams, from conceptual to executive phases; monitoring, instrumentation and performance reporting as part of Engineer of Record teams.\n\n\nWaste piles and dry stacking\nSoil and rock waste facilities, stockpiles and filtered tailings stacks for gold and iron mining, for throughputs up to 11 Mt/y and stack heights above 300 m.\n\n\nFoundations and slopes\nFoundation systems for large industrial plants, including vibrating structures; stability of natural and engineered slopes; seepage and geotechnical risk assessment.\n\n\nComputational geotechnics\nFinite element and limit equilibrium modeling, constitutive modeling and multivariate analysis of geotechnical data, in Python and Fortran.\n\n\n\nBackground and experience →"
+  },
+  {
+    "objectID": "index.html#from-the-blog",
+    "href": "index.html#from-the-blog",
+    "title": "Augusto Bopsin Borges",
+    "section": "From the blog",
+    "text": "From the blog\nNotes on poromechanics, numerical methods and the tools around them. Every post is listed on the blog page, which also carries an RSS feed.\n\n\n\n\n\nThe Biot coefficient in one thought experiment\n\n\n\nporomechanics\n\nderivations\n\n\n\n\nWhy b = 1 − K/Kₛ: the unjacketed test, the two state equations of linear poroelasticity, and what the result says about rocks versus soils.\n\n\n\n\n\n\nNov 8, 2026\n\n3 min\n\n\n\n\n\n\nWhy this site\n\n\n\nmeta\n\n\n\n\nWhat to expect here: research pages that change slowly, and a blog of short notes that change often.\n\n\n\n\n\n\nNov 8, 2026\n\n1 min\n\n\n\n\nNo matching items\n\n\nAll posts →"
+  },
+  {
+    "objectID": "index.html#recent-publications",
+    "href": "index.html#recent-publications",
+    "title": "Augusto Bopsin Borges",
+    "section": "Recent publications",
+    "text": "Recent publications\n\n\nA micromechanics-based approach to the poroelastic behavior of a double-porosity jointed rock medium Borges, A. B., Maghous, S. Submitted to Computers and Geotechnics, 2026. Under review\nMicromechanical approach to the effective poroelastic behavior of jointed rock masses under one-dimensional consolidation and finite element implementation Borges, A. B., Maghous, S. XLIII Ibero-Latin American Congress on Computational Methods in Engineering (CILAMCE 2022), Foz do Iguaçu, 2022.\nA simplified numerical approach to the evaluation of residual shaft friction induced by concrete curing in drilled shafts on granular soils Borges, A. B., Linn, R. V., Schnaid, F., Maghous, S. Revista IBRACON de Estruturas e Materiais, 13(5), e13505, 2020.\n\n\n\nAll publications →"
+  },
+  {
+    "objectID": "index.html#software",
+    "href": "index.html#software",
+    "title": "Augusto Bopsin Borges",
+    "section": "Software",
+    "text": "Software\nI develop finite element programs for poroelastic analysis — GEOMECH3D for single-porosity Biot media and GEOMECH3D-DP for the double-porosity formulation — together with their GiD® pre- and post-processing problem types, and GeoMicroLab, a Python library for implementing and verifying micromechanical models of porous and fractured materials.\n\nBrowse the software →"
   }
 ]
